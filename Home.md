@@ -1,6 +1,9 @@
-Welcome to the bigdiff-code wiki!
-
 ## Todo
+### Urgent
 - Store apps from Google Playstore with descriptions g.e. APAC and gradually update them.
 - Store repos from Github and gradually update them.
 - Connect apps and repos.
+- Return app and repo by given params e.g. package-name, patterns
+
+### Usual
+- None
